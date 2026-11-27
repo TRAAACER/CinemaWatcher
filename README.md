@@ -4,7 +4,7 @@
 
 > 仅读取公开排片页面，**不登录账号、不自动购票下单、不绕过验证码**，适合影迷个人蹲守 IMAX / 杜比 / 4K 重映 / 热门新片开票排片。
 
-## 核心特性
+## 核心特性（本项目纯粹vibe coding出来的，由Gemini 4 neon extra high和GPT 6 PRO 共同完成，分享出来给大家省省token，有问题可以提issue。）
 
 - **完全自定义监控影院**
   - 支持直接输入**纯数字猫眼影院 ID**（如 `12345`），或粘贴 PC 端（`https://www.maoyan.com/cinema/12345`）、手机端（`https://m.maoyan.com/shows/12345`）链接，自动规范化并防重复。
