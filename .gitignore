@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+
+# Packaging / Build artifacts (upload CinemaWatcher.exe via GitHub Releases instead)
+build/
+dist/
+*.spec
+*.zip
+
+# Local runtime data & logs
+*.log
+*.tmp
+*.sqlite3
+*.sqlite3-wal
+*.sqlite3-shm
+.DS_Store
+Thumbs.db

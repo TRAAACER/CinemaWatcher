@@ -1,0 +1,17 @@
+[project]
+name = "cinema-watcher"
+version = "1.0.0"
+description = "Lightweight Windows desktop monitor for new movie showtimes at customizable cinemas."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.11"
+dependencies = []
+keywords = ["cinema", "movie", "showtime", "monitor", "windows", "tkinter", "maoyan"]
+
+[project.urls]
+Homepage = "https://github.com/TRAAACER/CinemaWatcher"
+Repository = "https://github.com/TRAAACER/CinemaWatcher"
+Issues = "https://github.com/TRAAACER/CinemaWatcher/issues"
+
+[project.optional-dependencies]
+build = ["pyinstaller>=6.0"]
