@@ -29,7 +29,13 @@
 
 ## 快速开始
 
-### 方式一：源码直接运行（推荐开发者）
+### 方式一：直接下载 Windows 免安装版（推荐）
+
+前往 [Releases 页面](https://github.com/TRAAACER/CinemaWatcher/releases/latest) 下载最新的 `CinemaWatcher.exe`，双击即可运行（无需安装 Python）。
+
+> 若 Windows SmartScreen 提示“未知发布者”，选择「更多信息 → 仍要运行」即可（个人开源工具未购买商业代码签名证书，你也可以按方式三自行本地编译）。
+
+### 方式二：源码直接运行
 
 运行环境：Windows 10/11、Python 3.11+、本机已安装 Microsoft Edge（无需 `pip install` 任何运行依赖）。
 
@@ -39,7 +45,7 @@ cd CinemaWatcher
 python app.py
 ```
 
-### 方式二：自行打包为单文件 EXE
+### 方式三：自行打包为单文件 EXE
 
 ```powershell
 python -m pip install pyinstaller

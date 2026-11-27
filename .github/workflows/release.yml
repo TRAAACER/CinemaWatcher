@@ -1,0 +1,59 @@
+name: Release
+
+on:
+  push:
+    tags:
+      - "v*"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-and-release:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install PyInstaller
+        shell: pwsh
+        run: python -m pip install --upgrade pip pyinstaller
+
+      - name: Build and verify CinemaWatcher.exe
+        shell: pwsh
+        run: .\build.ps1 -CleanBuildDir
+
+      - name: Generate SHA256 checksum
+        shell: pwsh
+        run: |
+          $hash = (Get-FileHash .\dist\CinemaWatcher.exe -Algorithm SHA256).Hash
+          "CinemaWatcher.exe  $hash" | Set-Content -Path .\dist\SHA256.txt -Encoding utf8
+          Get-Content .\dist\SHA256.txt
+
+      - name: Upload build artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: CinemaWatcher-windows
+          path: |
+            dist/CinemaWatcher.exe
+            dist/SHA256.txt
+
+      - name: Publish GitHub Release
+        if: startsWith(github.ref, 'refs/tags/v')
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          $tag = "${{ github.ref_name }}"
+          $notes = @(
+            "## CinemaWatcher $tag",
+            "",
+            "- Windows 免安装单文件版：下载 `CinemaWatcher.exe` 后直接双击运行即可。",
+            "- 若 Windows SmartScreen 提示未知发布者，点击「更多信息」→「仍要运行」（因个人开源项目未购买商业代码签名证书）。",
+            "- 完整校验值见附件 `SHA256.txt`。"
+          ) -join "`n"
+          gh release create $tag .\dist\CinemaWatcher.exe .\dist\SHA256.txt --title "CinemaWatcher $tag" --notes $notes
