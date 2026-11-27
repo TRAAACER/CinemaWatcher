@@ -1,17 +1,35 @@
 [project]
 name = "cinema-watcher"
 version = "1.0.0"
-description = "Lightweight Windows desktop monitor for new movie showtimes at customizable cinemas."
+description = "Windows desktop cinema & movie showtime monitor for Maoyan with customizable filters (IMAX/Dolby/4K) and multi-channel push notifications."
 readme = "README.md"
 license = { file = "LICENSE" }
 requires-python = ">=3.11"
 dependencies = []
-keywords = ["cinema", "movie", "showtime", "monitor", "windows", "tkinter", "maoyan"]
+keywords = [
+    "maoyan",
+    "cinema",
+    "movie",
+    "showtime",
+    "cinema-monitor",
+    "movie-monitor",
+    "imax",
+    "windows",
+    "desktop-app",
+    "python",
+    "tkinter",
+    "edge-cdp",
+    "bark",
+    "serverchan",
+    "pushplus",
+    "notification",
+]
 
 [project.urls]
 Homepage = "https://github.com/TRAAACER/CinemaWatcher"
 Repository = "https://github.com/TRAAACER/CinemaWatcher"
 Issues = "https://github.com/TRAAACER/CinemaWatcher/issues"
+Releases = "https://github.com/TRAAACER/CinemaWatcher/releases"
 
 [project.optional-dependencies]
 build = ["pyinstaller>=6.0"]
