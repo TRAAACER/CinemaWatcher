@@ -34,7 +34,7 @@
 
 ---
 
-## 核心特性
+## 核心特性（本项目纯粹vibe coding出来的，由Gemini 4 neon和GPT 6 PRO 共同完成，分享出来给大家省省token，有问题可以提issue。）
 
 ### 1. 完全自定义监控影院
 - 支持直接输入**纯数字猫眼影院 ID**（如 `12345`），或粘贴 PC 端（`https://www.maoyan.com/cinema/12345`）、手机端（`https://m.maoyan.com/shows/12345`）链接，自动规范化并防重复。
