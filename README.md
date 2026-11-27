@@ -11,7 +11,7 @@
 >
 > *A lightweight, zero-dependency Windows desktop app that monitors public Maoyan cinema pages via local Microsoft Edge CDP and alerts you the moment new movie showtimes drop.*
 >
-> 💡 本项目纯粹 vibe coding 出来的，由 Gemini 4 neon extra high 和 GPT 6 PRO 共同完成，分享出来给大家省省 token，有问题欢迎提 [Issue](https://github.com/TRAAACER/CinemaWatcher/issues)。
+> 💡 本项目纯粹 vibe coding 出来的，由 Gemini 4 neon和 GPT 6 PRO 共同完成，分享出来给大家省省 token，有问题欢迎提 [Issue](https://github.com/TRAAACER/CinemaWatcher/issues)。
 
 ---
 
